@@ -1,0 +1,9 @@
+.notification-items {
+  border: 2px dashed #e1003c;
+  padding: 6px 12px;
+  margin: 8px;
+}
+
+.notification-items p {
+  margin: 4px 0;
+}
