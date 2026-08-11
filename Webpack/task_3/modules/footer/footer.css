@@ -1,0 +1,4 @@
+footer,
+p:last-of-type {
+  font-style: italic;
+}
